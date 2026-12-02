@@ -1,1 +1,3 @@
 creates test1.txt file
+Hello, I am learning Git and GitHub.
+This is my first Git project.
